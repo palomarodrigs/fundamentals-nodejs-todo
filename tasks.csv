@@ -1,0 +1,6 @@
+title,description
+Configurar Ambiente,Instalar dependências e configurar variáveis de ambiente do projeto.
+Implementar Login,Criar fluxo de autenticação com validação de formulário.
+Criar Dashboard,Desenvolver layout inicial do dashboard com gráficos e métricas.
+Integrar API,Conectar aplicação ao backend e tratar respostas de erro.
+Escrever Testes,Adicionar testes unitários para os principais componentes.
